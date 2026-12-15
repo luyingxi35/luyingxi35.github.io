@@ -1,50 +1,15 @@
-<h2 id="experience" style="margin: 2px 0px -15px;">Experience</h2>
-
-<div class="publications">
-<ol class="bibliography">
-
-{% for link in site.data.experience.main %}
-
-<li>
-<div class="pub-row">
-  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    {% if link.image %} 
-    <img src="{{ link.image }}" alt="{{ link.title | escape }}" class="teaser img-fluid z-depth-1" style="object-fit: contain;">
-    {% if link.conference_short %} 
-    <abbr class="badge">{{ link.conference_short }}</abbr>
-    {% endif %}
-    {% endif %}
-  </div>
-  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-      <div class="title"><a href="{{ link.page }}">{{ link.title }}</a></div>
-      {% if link.time %} 
-      <div class="time">
-      <i>{{ link.time }}</i>
+<section class="block" id="experience">
+  <div class="section-head"><h2>Experience</h2></div>
+  {% for job in site.data.experience.main %}
+    <article class="job">
+      <img src="{{ job.image }}" alt="" loading="lazy">
+      <div>
+        <div class="job-label">
+          <h3><a href="{{ job.page }}" target="_blank" rel="noopener">{{ job.title | escape }}{% include icon.html name="ArrowUpRight" %}</a></h3>
+          <time>{{ job.time }}</time>
+        </div>
+        <p>{{ job.description }}</p>
       </div>
-      {% endif %}
-      {% if link.description %} 
-      <div class="description">
-      {{ link.description }}
-      {% endif %}
-      {% if link.language %} 
-      <div class="language">
-      <strong>Language: </strong>{{ link.language }}</div>
-      {% endif %}
-      </div>
-    <div class="links">
-      <!-- {% if link.page %} 
-      <a href="{{ link.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Lab Website</a>
-      {% endif %} -->
-      {% if link.others %} 
-      {{ link.others }}
-      {% endif %}
-    </div>
-  </div>
-</div>
-</li>
-<br>
-
-{% endfor %}
-
-</ol>
-</div>
+    </article>
+  {% endfor %}
+</section>

@@ -1,0 +1,15 @@
+<div class="links">
+  {% if include.item.pdf %}
+    <a href="{{ include.item.pdf }}" target="_blank" rel="noopener">{% include icon.html name="FileText" %}PDF</a>
+  {% endif %}
+  {% if include.item.code %}
+    <a href="{{ include.item.code }}" target="_blank" rel="noopener">{% include icon.html name="Github" %}Code</a>
+  {% endif %}
+  {% if include.item.page %}
+    <a href="{{ include.item.page }}" target="_blank" rel="noopener">{% include icon.html name="Globe" %}Project Page</a>
+  {% endif %}
+  {% if include.item.video %}
+    <a href="{{ include.item.video }}" target="_blank" rel="noopener">{% include icon.html name="Play" %}Video</a>
+  {% endif %}
+  {% if include.item.notes %}<span class="team-note">{{ include.item.notes }}</span>{% endif %}
+</div>

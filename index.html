@@ -1,0 +1,37 @@
+---
+layout: homepage
+---
+
+<div class="intro" aria-label="About me">
+  <div class="intro-copy">
+    <div class="greeting">Hi, I’m</div>
+    <h1>{{ site.title[1] | split: ' ' | first }} <em>{{ site.title[1] | split: ' ' | last }}</em><span lang="zh-Hans">{{ site.title[0] }}</span></h1>
+    <p class="intro-bio">I’m a fourth-year undergraduate studying AI in the <a href="https://iiis.tsinghua.edu.cn/en/" target="_blank" rel="noopener">Yao Class</a> at <a href="{{ site.affiliation_link }}" target="_blank" rel="noopener">{{ site.affiliation }}</a>.</p>
+    <p>My research focuses on <strong>LLM-based embodied agents</strong> for <span class="highlight">Physical AI</span>.</p>
+    <p class="mentors">I work with <a href="https://keg.cs.tsinghua.edu.cn/yuxiao/" target="_blank" rel="noopener">Prof. Yuxiao Dong</a> and previously worked with <a href="https://www.mengdixu.me/" target="_blank" rel="noopener">Prof. Mengdi Xu</a> and <a href="https://ericyi.github.io/" target="_blank" rel="noopener">Prof. Li Yi</a>.</p>
+    {% include contact.html %}
+  </div>
+  <div class="collage">
+    <div class="print">
+      <div class="tape"></div>
+      <img src="{{ site.avatar }}" alt="Yingxi Lu on a tree-lined path" fetchpriority="high">
+      <div class="caption">Beijing, China</div>
+    </div>
+  </div>
+</div>
+
+{% include publications.md %}
+{% include research.html %}
+{% include projects.md %}
+{% include experience.md %}
+{% include selected_awards.md %}
+
+<section class="closing">
+  <div>
+    <h2>Beyond research</h2>
+    <p>Before Tsinghua, I was a member of the <strong>China National Physics Olympiad Training Team</strong>.</p>
+    <p>Outside the lab, I love <span class="hobby">🏊‍♂️ swimming</span>, <span class="hobby">⚾ softball</span>, <span class="hobby">🏸 badminton</span>, <span class="hobby">🎤 singing</span>, <span class="hobby">📖 reading</span>, and <span class="hobby">🌍 traveling</span>.</p>
+    <p>I’m always happy to chat about research and collaborations. ✨</p>
+    {% include contact.html %}
+  </div>
+</section>

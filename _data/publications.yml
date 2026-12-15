@@ -4,7 +4,8 @@ main:
     conference: CoRL 2026 Workshop on Continually Self-Improving Robots (CSIR)
     pdf: https://luyingxi35.github.io/RoboFAPE/paper/RoboFAPE.pdf
     page: https://luyingxi35.github.io/RoboFAPE/
-    image: ./assets/img/robofape.jpg
+    id: robofape
+    image: ./assets/img/robofape.webp
 
   - title: Rethinking Causal Action Tokenization with Conditional Annealing in Flow Matching
     authors: <a href="https://chenyuzhangx.github.io/" target="_blank">Chenyu Zhang*</a>, <a href="https://scholar.google.com/citations?user=9SDGjroAAAAJ&" target="_blank">Yuhang Cao*</a>, Daru Du, <strong>Yingxi Lu</strong>, Jing Shao, <a href="https://jedward225.github.io/" target="_blank">Jiajun Liu</a>, <a href="https://gcfy63821.github.io/" target="_blank">Ruoqu Chen</a>, <a href="https://xiaohu-art.github.io/" target="_blank">Liu Cao</a>, <a href="https://mrmoore98.github.io/liuyicheng/" target="_blank">Yicheng Liu</a>, <a href="https://hangzhaomit.github.io/" target="_blank">Hang Zhao</a>, <a href="https://www.mengdixu.me/" target="_blank">Mengdi Xu†</a>
@@ -12,13 +13,15 @@ main:
     pdf: https://arxiv.org/pdf/2609.35469
     code: https://github.com/ChenyuZhangX/CausalActionTokenizer
     page: https://chenyuzhangx.github.io/CATok/
-    image: ./assets/img/catok.jpg
+    id: catok
+    image: ./assets/img/catok.webp
 
   - title: What Do VLAs Actually Learn through In-Context Failure Conditioning?
     authors: <a href="https://jedward225.github.io/" target="_blank">Jiajun Liu</a>, Jieming Li, Zi Zhuang, Hang Yu, Qingli Chen, <a href="https://xiaohu-art.github.io/" target="_blank">Liu Cao</a>, <strong>Yingxi Lu</strong>, <a href="https://gcfy63821.github.io/" target="_blank">Ruoqu Chen</a>, <a href="https://scholar.google.com/citations?user=9SDGjroAAAAJ&" target="_blank">Yuhang Cao</a>, <a href="https://chenyuzhangx.github.io/" target="_blank">Chenyu Zhang</a>, <a href="https://linyankai.github.io/" target="_blank">Yankai Lin</a>, <a href="https://www.mengdixu.me/" target="_blank">Mengdi Xu†</a>
     conference: CVPR 2026 Workshop on 3D-LLM/VLA
     code: https://github.com/jedward225/RoboRetry/
-    image: ./assets/img/roboretry_workshop.drawio.png
+    id: roboretry
+    image: ./assets/img/roboretry_workshop.drawio.webp
     page: https://jedward225.github.io/RoboRetry/
   # - title: "Hold My Beer🍻: Learning Gentle Humanoid Locomotion and End-Effector Stabilization Control"
   #   authors: <strong>Yitang Li</strong>, Yuanhang Zhang, Wenli Xiao, Chaoyi Pan, Haoyang Weng, Guanqi He, Tairan He, Guanya Shi

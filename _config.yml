@@ -23,29 +23,15 @@ github_link: https://github.com/luyingxi35
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: ./assets/img/lyx_2.jpg
-favicon: ./assets/img/icon-hat.png
-favicon_dark: ./assets/img/icon-hat.png
+avatar: ./assets/img/spring.webp
+favicon: ./assets/img/sunrise.svg
+favicon_dark: ./assets/img/sunrise.svg
 
-# Footnote
-# You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
-enable_footnote: true
-
-# Auto Dark Mode
-# You may use the option to disable the automatic dark theme
-auto_dark_mode: true
-
-# Font
-# You can use this option to choose between Serif or Sans Serif fonts.
-font: "Sans Serif" # or "Sans Serif"
+timezone: Asia/Shanghai
 
 # Google Analytics ID
 # Please remove this if you don't use Google Analytics
 google_analytics: G-LDLTP3K3RR
-
-# Use this project as a remote theme for GitHub Pages
-# See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
-remote_theme: yaoyao-liu/minimal-light
 
 # The following files will be removed from the generated website.
 exclude:
